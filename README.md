@@ -10,11 +10,11 @@
 
 ## What it does / Ce que fait OFEK Kids
 
-The child chooses characters (a cat, a dragon, Santa Claus, a rocket, a fire truck…), places them in a scene, and picks a
+The child chooses characters (a cat, a dragon, Santa Claus, a robot, a fire truck…), places them in a scene, and picks a
 style and some music. OFEK Kids turns it into a little 5-second cartoon, in modeling clay, felt or colored pencils.
 The bean, a little green character, guides the child with its voice, in English or in French.
 
-L'enfant choisit ses personnages (un chat, un dragon, le Père Noël, une fusée, un camion de pompiers…), les pose dans un décor,
+L'enfant choisit ses personnages (un chat, un dragon, le Père Noël, un robot, un camion de pompiers…), les pose dans un décor,
 puis choisit un style et une musique. OFEK Kids en fait un petit dessin animé de 5 secondes, en pâte à modeler, en feutrine ou
 en crayons de couleur. Le haricot, le petit personnage vert, guide l'enfant avec sa voix, en français ou en anglais.
 
