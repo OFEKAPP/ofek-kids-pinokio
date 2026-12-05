@@ -26,8 +26,10 @@ lire, pas de compte, pas de publicité. OFEKIDS est une application à part : OF
 
 The adult installs it and stays nearby; the child plays. Never leave a child alone in front of the screen, and keep it short.
 Every video is made by an AI: say so when you share it.
+Speech bubbles are checked: words about nudity, sex or violence, and swear words, are refused.
 L'adulte installe et reste à côté ; l'enfant joue. Ne laisse jamais un enfant seul devant l'écran, et pas longtemps.
 Chaque vidéo est faite par une IA : dis-le quand tu la partages.
+Les bulles sont vérifiées : les mots de nudité, de sexe ou de violence, et les gros mots, sont refusés.
 
 ## How to use / Comment s'en servir
 
