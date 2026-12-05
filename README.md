@@ -39,9 +39,9 @@ Les bulles sont vérifiées : les mots de nudité, de sexe ou de violence, et le
    téléchargement (environ 40 Go) : ça peut prendre un moment.
 2. **Start**, then **Open OFEKIDS**. / **Start**, puis **Open OFEKIDS**.
 3. In the app: choose your characters, place them, add a speech bubble if you like, press the **Go!** star, choose the
-   style, "Up close" or "From far away", 5 or 10 seconds and the music, then press the **Make my video!** cloud. When the
+   style, "Up close" or "From far away", 5 or 10 seconds, the weather (sun, night, rain or snow) and the music, then press the **Make my video!** cloud. When the
    star dances, the video is ready. / Dans l'appli : choisis tes personnages, pose-les, ajoute une bulle si tu veux, appuie
-   sur l'étoile **Go !**, choisis le style, « De près » ou « De loin », 5 ou 10 secondes et la musique, puis appuie sur le
+   sur l'étoile **Go !**, choisis le style, « De près » ou « De loin », 5 ou 10 secondes, le temps qu'il fait (soleil, nuit, pluie ou neige) et la musique, puis appuie sur le
    nuage **Fais ma vidéo !**. Quand l'étoile danse, la vidéo est prête.
 4. **Update** — gets the latest OFEKIDS. Your videos and the model are kept. / Récupère la dernière version d'OFEKIDS.
    Tes vidéos et le modèle sont gardés.
