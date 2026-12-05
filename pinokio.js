@@ -1,8 +1,8 @@
 const path = require('path')
 module.exports = {
   version: "7.0",
-  title: "OFEK Kids",
-  description: "[Mac Apple Silicon] A free app for children aged 3 to 6, with an adult nearby: choose characters, place them in a scene, pick a style and some music, and OFEK Kids turns it into a little 5-second cartoon. Everything stays on your Mac. Created by Joseph, a film production technician.",
+  title: "OFEKIDS",
+  description: "[Mac Apple Silicon] A free app for children aged 3 to 6, with an adult nearby: choose characters, place them in a scene, give them a speech bubble, pick a style and some music, and OFEKIDS turns it into a little cartoon of 5 or 10 seconds, with puppets or in felt, where the characters speak. Everything stays on your Mac. Created by Joseph, a film production technician.",
   icon: "icon.png",
   menu: async (kernel, info) => {
     let installed = info.exists("app/.ofek/install.ok")
@@ -26,7 +26,7 @@ module.exports = {
           return [{
             default: true,
             icon: "fa-solid fa-rocket",
-            text: "Open OFEK Kids",
+            text: "Open OFEKIDS",
             href: local.url,
           }, {
             icon: 'fa-solid fa-terminal',

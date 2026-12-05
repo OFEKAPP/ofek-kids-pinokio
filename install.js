@@ -7,14 +7,14 @@ module.exports = {
       when: "{{platform !== 'darwin' || arch !== 'arm64'}}",
       method: "shell.run",
       params: {
-        message: "printf 'Error%s\\n' ': OFEK Kids needs a Mac with Apple Silicon (M1 or later). / OFEK Kids demande un Mac Apple Silicon (M1 ou plus recent).'"
+        message: "printf 'Error%s\\n' ': OFEKIDS needs a Mac with Apple Silicon (M1 or later). / OFEKIDS demande un Mac Apple Silicon (M1 ou plus recent).'"
       }
     },
     {
       method: "input",
       params: {
-        title: "OFEK Kids — Licences",
-        description: "OFEK Kids is free. It installs on your Mac an open video model and its tools, each under its own licence (Apache 2.0, MIT): the full list is in the THIRD_PARTY_NOTICES.md file. The videos are made by an AI, on your Mac: OFEK Kids does not control their content. OFEK Kids is made for children aged 3 to 6, with an adult nearby. Say it is AI when you share a video. By continuing, you accept these licences. — OFEK Kids est gratuit. Il installe sur ton Mac un modèle vidéo ouvert et ses outils, chacun sous sa licence (Apache 2.0, MIT) : la liste complète est dans le fichier THIRD_PARTY_NOTICES.md. Les vidéos sont faites par une IA, sur ton Mac : OFEK Kids ne contrôle pas leur contenu. OFEK Kids est fait pour les enfants de 3 à 6 ans, avec un adulte à côté. Dis que c'est de l'IA quand tu partages une vidéo. En continuant, tu acceptes ces licences."
+        title: "OFEKIDS — Licences",
+        description: "OFEKIDS is free. It installs on your Mac: LTX-2.3 by Lightricks (LTX-2 Community License), Gemma 3 by Google (Gemma Terms of Use), Demucs (MIT) and two style LoRAs by vrgamedevgirl; the full list is in the THIRD_PARTY_NOTICES.md file. It needs about 40 GB of free disk space. The videos are made by an AI, on your Mac: OFEKIDS does not control their content. OFEKIDS is made for children aged 3 to 6, always with an adult nearby, and not for long. Say it is AI when you share a video. By continuing, you accept these licences. — OFEKIDS est gratuit. Il installe sur ton Mac : LTX-2.3 de Lightricks (LTX-2 Community License), Gemma 3 de Google (Gemma Terms of Use), Demucs (MIT) et deux LoRAs de style de vrgamedevgirl ; la liste complète est dans le fichier THIRD_PARTY_NOTICES.md. Il faut environ 40 Go libres sur le disque. Les vidéos sont faites par une IA, sur ton Mac : OFEKIDS ne contrôle pas leur contenu. OFEKIDS est fait pour les enfants de 3 à 6 ans, toujours avec un adulte à côté, et pas longtemps. Dis que c'est de l'IA quand tu partages une vidéo. En continuant, tu acceptes ces licences."
       }
     },
     {
@@ -33,7 +33,7 @@ module.exports = {
     {
       method: "notify",
       params: {
-        html: "OFEK Kids is installed: click \"Start\" in the left menu. / OFEK Kids est installé : clique sur « Start » dans le menu de gauche."
+        html: "OFEKIDS is installed: click \"Start\" in the left menu. / OFEKIDS est installé : clique sur « Start » dans le menu de gauche."
       }
     }
   ]

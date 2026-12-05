@@ -4,7 +4,7 @@ module.exports = {
     {
       method: "shell.run",
       params: {
-        venv: "moteur/venv",
+        venv: ".venv",
         path: "app",
         message: [
           "python ofek_kids.py {{port}}"
