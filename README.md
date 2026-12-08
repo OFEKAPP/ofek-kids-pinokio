@@ -62,9 +62,12 @@ Your videos are in this launcher's folder, in `app/videos`. / Tes vidéos sont d
 
 ## Privacy / Vie privée
 
-OFEKIDS runs only on your Mac. It listens only on 127.0.0.1 (your own computer) and sends nothing. The Internet is only
-used to install it. / OFEKIDS ne tourne que sur ton Mac. Il n'écoute que 127.0.0.1 (ton propre ordinateur) et n'envoie
-rien. Internet sert seulement à l'installation.
+OFEKIDS runs only on your Mac. It listens only on 127.0.0.1 (your own computer) and sends nothing about you or your
+children. The Internet is used to install it, and for one tiny thing since 2.1.0: the Help page reads the number of the
+latest version on GitHub, to tell parents when an update exists. / OFEKIDS ne tourne que sur ton Mac. Il n'écoute que
+127.0.0.1 (ton propre ordinateur) et n'envoie rien sur toi ni sur tes enfants. Internet sert à l'installer, et depuis la
+2.1.0 à une toute petite chose : la page Aide lit le numéro de la dernière version sur GitHub, pour prévenir les parents
+qu'une mise à jour existe.
 
 ## Licences
 
