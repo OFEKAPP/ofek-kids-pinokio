@@ -2,6 +2,9 @@
 
 [![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/OFEKAPP/ofek-kids-pinokio)
 
+Instagram: [@ofekapp](https://www.instagram.com/ofekapp/) · Big brother for filmmakers: [OFEK](https://github.com/OFEKAPP/ofek-pinokio)
+
+
 ![OFEKIDS](icon.png)
 
 **Your characters come to life. A free app for children aged 3 to 6, on Apple Silicon Macs. Created by Joseph, a film production technician.**
