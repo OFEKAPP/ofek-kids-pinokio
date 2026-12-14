@@ -15,12 +15,12 @@ Instagram: [@ofekapp](https://www.instagram.com/ofekapp/) · Big brother for fil
 
 The child chooses characters (a cat, a dragon, Santa Claus, a robot, a fire truck…), places them in a scene, can give them
 a speech bubble to say something, and picks a style and some music. OFEKIDS turns it into a little cartoon of 5 or 10
-seconds, with puppets or in felt, where the characters speak. The bean, a little green character, guides the child with its
+seconds, with puppets or in felt, where the characters speak. The child can also draw a picture with felt pens on the screen: OFEKIDS turns the drawing into a cartoon, and a little word typed by the child or the parent can be said by the hero. The video reimagines the drawing: it does not copy it. The bean, a little green character, guides the child with its
 voice, in English or in French.
 
 L'enfant choisit ses personnages (un chat, un dragon, le Père Noël, un robot, un camion de pompiers…), les pose dans un décor,
 peut leur donner une bulle pour qu'ils disent quelque chose, puis choisit un style et une musique. OFEKIDS en fait un petit
-dessin animé de 5 ou 10 secondes, en marionnettes ou en feutrine, où les personnages parlent. Le haricot, le petit personnage
+dessin animé de 5 ou 10 secondes, en marionnettes ou en feutrine, où les personnages parlent. L'enfant peut aussi dessiner aux feutres à l'écran : OFEKIDS transforme le dessin en dessin animé, et un petit mot écrit par l'enfant ou le parent peut être dit par le héros. La vidéo réinvente le dessin : elle ne le recopie pas. Le haricot, le petit personnage
 vert, guide l'enfant avec sa voix, en français ou en anglais.
 
 **Only for children / Seulement pour les enfants.** Friendly characters, candy colors, nothing to read, no account, no ads.
