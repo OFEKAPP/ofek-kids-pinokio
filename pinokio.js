@@ -2,7 +2,7 @@ const path = require('path')
 module.exports = {
   version: "7.0",
   title: "OFEKIDS",
-  description: "[Mac Apple Silicon] A free app for children aged 3 to 6, with an adult nearby: draw a picture and watch it become a little cartoon, or choose characters, place them in a scene, give them a speech bubble, pick a style and some music, and OFEKIDS turns it into a little cartoon of 5 or 10 seconds, with puppets or in felt, where the characters speak. Everything stays on your Mac. Created by Joseph, a film production technician.",
+  description: "[Mac Apple Silicon] A free app for children aged 3 to 6, with an adult nearby: draw a picture and watch it become a little cartoon, or choose characters, place them in a scene, give them a speech bubble, pick a style and some music, and OFEKIDS turns it into a little cartoon of 5 or 10 seconds, with puppets, in felt or in 3D animation, where the characters speak. Everything stays on your Mac. Created by Joseph, a film production technician.",
   icon: "icon.png",
   menu: async (kernel, info) => {
     let installed = info.exists("app/.ofek/install.ok")
