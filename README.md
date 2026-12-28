@@ -45,6 +45,8 @@ Of course, the app is still completely free.
 
 🖥️ For the best experience, use full screen with the “Big screen” button, at the top left.
 
+🔄 Already installed? Click Update in Pinokio, then Start. From 3.1.1, it is only about 100 MB.
+
 It runs on your Mac (Apple chip), 16 GB minimum.
 Thank you to Lightricks for LTX, and to dgrauet for ltx-2-mlx.
 
@@ -83,6 +85,8 @@ Vous pouvez découvrir avec la vidéo de démonstration que je ne sais toujours 
 Bien sûr, l'application reste entièrement gratuite.
 
 🖥️ Pour une meilleure expérience, privilégie le plein écran, avec le bouton « En grand », en haut à gauche.
+
+🔄 Déjà installé ? Clique sur Update dans Pinokio, puis sur Start. Depuis la 3.1.1, c'est environ 100 Mo seulement.
 
 Il tourne sur ton Mac (puce Apple), 16 Go minimum.
 Merci à Lightricks pour LTX, et à dgrauet pour ltx-2-mlx.
