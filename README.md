@@ -15,7 +15,7 @@ Instagram: [@ofekapp](https://www.instagram.com/ofekapp/) · Big brother for fil
 
 ### 🟩 OFEKIDS 3.2.0 — a whole new OFEKIDS, for free
 
-I rebuilt OFEKIDS. Here is what is new.
+I rebuilt OFEKIDS. Here is what is new. OFEKIDS now runs on LTX 2.5.
 
 With the end-of-year holidays and the little time I had, I bring you this **new design, new world**.
 
@@ -48,7 +48,7 @@ Thank you to Lightricks for LTX, and to dgrauet for ltx-2-mlx.
 
 ### 🟩 OFEKIDS 3.2.0 — un OFEKIDS tout neuf, gratuitement
 
-J'ai refait OFEKIDS. Voici les nouveautés.
+J'ai refait OFEKIDS. Voici les nouveautés. OFEKIDS tourne maintenant avec LTX 2.5.
 
 Avec les vacances de fin d'année et le peu de temps que j'ai eu, je vous propose ce **Nouveau design, Nouveau Monde**.
 
@@ -105,9 +105,9 @@ Les bulles sont vérifiées : les mots de nudité, de sexe ou de violence, et le
 ## How to use / Comment s'en servir
 
 1. **Install** — read and accept the licences window, then OFEKIDS downloads its code, its Python environments and its
-   video model (LTX-2.3). This is a large download (about 40 GB): it can take a while. / Lis et accepte la fenêtre des
-   licences, puis OFEKIDS télécharge son code, ses environnements Python et son modèle vidéo (LTX-2.3). C'est un gros
-   téléchargement (environ 40 Go) : ça peut prendre un moment.
+   video model (LTX-2.5). This is a large download (about 55 GB): it can take a while. / Lis et accepte la fenêtre des
+   licences, puis OFEKIDS télécharge son code, ses environnements Python et son modèle vidéo (LTX-2.5). C'est un gros
+   téléchargement (environ 55 Go) : ça peut prendre un moment.
 2. **Start**, then **Open OFEKIDS**. / **Start**, puis **Open OFEKIDS**.
 3. In the app: choose your characters, place them, add a speech bubble if you like, press the **Go!** star, choose the
    style, "Up close" or "From far away", 5 or 10 seconds, the weather (sun, night, rain or snow) and the music, then press the **Make my video!** cloud. When the
@@ -127,9 +127,9 @@ Your videos are in this launcher's folder, in `app/videos`. / Tes vidéos sont d
 - A Mac with Apple Silicon (M1 or later) and at least 16 GB of memory. / Un Mac Apple Silicon (M1 ou plus récent) avec au moins
   16 Go de mémoire.
 - macOS 14 (Sonoma) or later. / macOS 14 (Sonoma) ou plus récent.
-- About 40 GB of free disk space. / Environ 40 Go libres sur le disque.
-- Time measured on a 16 GB Mac: about 9 minutes for a 5-second video; a 10-second video takes longer. / Temps mesuré sur un
-  Mac de 16 Go : environ 9 minutes pour une vidéo de 5 secondes ; une vidéo de 10 secondes prend plus longtemps.
+- About 55 GB of free disk space. / Environ 55 Go libres sur le disque.
+- Time measured on a 16 GB Mac: about 8 minutes for a 5-second video; a 10-second video takes longer. / Temps mesuré sur un
+  Mac de 16 Go : environ 8 minutes pour une vidéo de 5 secondes ; une vidéo de 10 secondes prend plus longtemps.
 
 ## Privacy / Vie privée
 
