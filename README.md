@@ -46,7 +46,11 @@ Of course, the app is still completely free.
 It runs on your Mac (Apple chip), 16 GB minimum.
 Thank you to Lightricks for LTX, and to dgrauet for ltx-2-mlx.
 
-### 🟩 OFEKIDS 3.2.0 — un OFEKIDS tout neuf, gratuitement
+Thank you to the people who took the time to report bugs and share ideas.
+
+Thanks to Pinokio for this free space to present our projects.
+
+### 🟩 OFEKIDS 3.2.0 — un OFEKIDS tout neuf 🟩
 
 J'ai refait OFEKIDS. Voici les nouveautés. OFEKIDS tourne maintenant avec LTX 2.5.
 
@@ -78,6 +82,10 @@ Bien sûr, l'application reste entièrement gratuite.
 
 Il tourne sur ton Mac (puce Apple), 16 Go minimum.
 Merci à Lightricks pour LTX, et à dgrauet pour ltx-2-mlx.
+
+Merci aux personnes qui ont pris le temps de me signaler les bugs et aussi des idées.
+
+Merci à Pinokio pour cet espace gratuit pour présenter nos projets.
 
 ## What it does / Ce que fait OFEKIDS
 
