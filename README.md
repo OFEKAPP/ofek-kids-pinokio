@@ -161,5 +161,5 @@ qu'une mise à jour existe.
 Each model and each piece of music keeps its own licence: see the THIRD_PARTY_NOTICES.md file in OFEKIDS' folder.
 Chaque modèle et chaque musique garde sa licence : voir le fichier THIRD_PARTY_NOTICES.md dans le dossier d'OFEKIDS.
 
-OFEKIDS © 2026 Joseph. Some rights reserved: documentation and assets under CC BY-NC-ND 4.0; the code is proprietary.
-Certains droits réservés : documentation et visuels sous CC BY-NC-ND 4.0 ; le code est propriétaire.
+OFEKIDS © 2026 Joseph. Some rights reserved: the code, design and texts are proprietary; characters, visuals, voices and logo under CC BY-NC-ND 4.0.
+Certains droits réservés : le code, le design et les textes sont propriétaires ; personnages, visuels, voix et logo sous CC BY-NC-ND 4.0.
