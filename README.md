@@ -43,6 +43,8 @@ You can see in the demo video that I still absolutely cannot draw. 😄
 
 Of course, the app is still completely free.
 
+🖥️ For the best experience, use full screen with the “Big screen” button, at the top left.
+
 It runs on your Mac (Apple chip), 16 GB minimum.
 Thank you to Lightricks for LTX, and to dgrauet for ltx-2-mlx.
 
@@ -79,6 +81,8 @@ Vous pouvez découvrir avec la vidéo de démonstration que je ne sais toujours 
 🦕 **Le monde des dinosaures** arrive bientôt.
 
 Bien sûr, l'application reste entièrement gratuite.
+
+🖥️ Pour une meilleure expérience, privilégie le plein écran, avec le bouton « En grand », en haut à gauche.
 
 Il tourne sur ton Mac (puce Apple), 16 Go minimum.
 Merci à Lightricks pour LTX, et à dgrauet pour ltx-2-mlx.
