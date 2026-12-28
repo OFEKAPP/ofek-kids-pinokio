@@ -11,6 +11,74 @@ Instagram: [@ofekapp](https://www.instagram.com/ofekapp/) · Big brother for fil
 
 *Tes personnages prennent vie. Une application gratuite pour les enfants de 3 à 6 ans, sur les Mac Apple Silicon. Créée par Joseph, technicien en production cinématographique.*
 
+## New in 3.2.0 / Nouveautés 3.2.0
+
+### 🟩 OFEKIDS 3.2.0 — a whole new OFEKIDS, for free
+
+I rebuilt OFEKIDS. Here is what is new.
+
+With the end-of-year holidays and the little time I had, I bring you this **new design, new world**.
+
+I wanted it to be a bit like a treasure hunt, where children and parents have fun looking for little beans, baby bottles and keys to activate and discover other worlds.
+
+🌱 **Grow your bean.** Water it, give it a name, and visit its house.
+
+✨ **The magic forest and the attic.** A magic baby bottle is hidden there. Find it and you win something new.
+
+🏖️ **Four worlds:** the beach, the snow, outer space and under the sea. The bean family is dressed for each one. Move your characters, make them bigger or smaller, and the scene becomes a video.
+
+Now children and parents can draw on a whiteboard, with crayons, with backgrounds they can change, bean families. Accessories for each world will soon appear in the app, to win for free.
+
+🎁 **A present in every world.** More accessories will be won later.
+
+You can see in the demo video that I still absolutely cannot draw. 😄
+
+🎭 **The theatre and the drawing page** have a new look.
+
+🍿 **The cinema room**, to watch your films together. A short video shows how OFEKIDS works.
+
+📖 **A new help page**, with big pictures and a voice, and a page for parents.
+
+🦕 **The dinosaur world** is coming soon.
+
+Of course, the app is still completely free.
+
+It runs on your Mac (Apple chip), 16 GB minimum.
+Thank you to Lightricks for LTX, and to dgrauet for ltx-2-mlx.
+
+### 🟩 OFEKIDS 3.2.0 — un OFEKIDS tout neuf, gratuitement
+
+J'ai refait OFEKIDS. Voici les nouveautés.
+
+Avec les vacances de fin d'année et le peu de temps que j'ai eu, je vous propose ce **Nouveau design, Nouveau Monde**.
+
+Je l'ai voulu un peu comme une chasse au trésor, où enfants et parents s'amusent à chercher des petits haricots, des biberons et des clés pour activer, découvrir d'autres mondes.
+
+🌱 **Fais grandir ton haricot.** On l'arrose, on lui donne un prénom, et on visite sa maison.
+
+✨ **La forêt magique et le grenier.** Un biberon magique y est caché. On le trouve, et on gagne une nouveauté.
+
+🏖️ **Quatre mondes :** la plage, la neige, l'espace et le fond de la mer. La famille haricot s'habille pour chacun. On déplace les personnages, on les agrandit ou on les rétrécit, et la scène devient une vidéo.
+
+Maintenant, l'enfant et les parents peuvent dessiner, sur un tableau blanc, avec des crayons, avec des fonds d'écran interchangeables, des familles haricots. Des accessoires pour chaque monde apparaîtront bientôt dans l'application, à gagner gratuitement.
+
+🎁 **Un cadeau dans chaque monde.** D'autres accessoires se gagneront plus tard.
+
+Vous pouvez découvrir avec la vidéo de démonstration que je ne sais toujours absolument pas dessiner. 😄
+
+🎭 **Le théâtre et la page dessin** ont un nouveau look.
+
+🍿 **La salle de cinéma**, pour regarder les films ensemble. Une petite vidéo (en anglais) montre comment marche OFEKIDS.
+
+📖 **Une nouvelle page d'aide**, en grandes images avec la voix, et une page pour les parents.
+
+🦕 **Le monde des dinosaures** arrive bientôt.
+
+Bien sûr, l'application reste entièrement gratuite.
+
+Il tourne sur ton Mac (puce Apple), 16 Go minimum.
+Merci à Lightricks pour LTX, et à dgrauet pour ltx-2-mlx.
+
 ## What it does / Ce que fait OFEKIDS
 
 The child chooses characters (a cat, a dragon, Santa Claus, a robot, a fire truck…), places them in a scene, can give them
