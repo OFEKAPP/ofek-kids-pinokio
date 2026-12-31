@@ -11,6 +11,24 @@ Instagram: [@ofekapp](https://www.instagram.com/ofekapp/) · Big brother for fil
 
 *Tes personnages prennent vie. Une application gratuite pour les enfants de 3 à 6 ans, sur les Mac Apple Silicon. Créée par Joseph, technicien en production cinématographique.*
 
+## New in 3.2.3 / Nouveautés 3.2.3
+
+🎤 **Speak instead of typing!** Press the microphone, say a short sentence, and your character says it in the video. It works in the theatre, in "I draw" and in the worlds. The voice is turned into words on your Mac: nothing is sent online and the recording is not kept.
+
+The microphone needs macOS 26 or later, with your language (English or French) available in Apple's speech tool. Otherwise the button does not appear, and you type as before.
+
+🖥️ **The pages fit your window**, large or small.
+
+✨ **The page opens straight on the right background.**
+
+*🎤 **Parle au lieu d'écrire !** Appuie sur le micro, dis une petite phrase, et ton personnage la dit dans la vidéo. Il est dans le théâtre, dans « Je dessine » et dans les mondes. La voix devient des mots sur ton Mac : rien n'est envoyé en ligne et l'enregistrement n'est pas gardé.*
+
+*Le micro demande macOS 26 ou plus récent, avec ta langue (français ou anglais) disponible dans l'outil vocal d'Apple. Sinon, le bouton ne s'affiche pas et on écrit comme avant.*
+
+*🖥️ **Les pages s'adaptent à ta fenêtre**, grande ou petite.*
+
+*✨ **La page s'ouvre directement sur le bon décor.***
+
 ## New in 3.2.2 / Nouveautés 3.2.2
 
 🎉 **Happy New Year 2027!** A New Year message appears on the home page from January 1 to 7.
