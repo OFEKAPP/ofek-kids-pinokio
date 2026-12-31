@@ -11,6 +11,12 @@ Instagram: [@ofekapp](https://www.instagram.com/ofekapp/) · Big brother for fil
 
 *Tes personnages prennent vie. Une application gratuite pour les enfants de 3 à 6 ans, sur les Mac Apple Silicon. Créée par Joseph, technicien en production cinématographique.*
 
+## New in 3.2.4 / Nouveautés 3.2.4
+
+🎨 **The big microphone now appears right on the scenery**, without the purple veil.
+
+*🎨 **Le gros micro apparaît maintenant directement sur le décor**, sans le voile violet.*
+
 ## New in 3.2.3 / Nouveautés 3.2.3
 
 🎤 **Speak instead of typing!** Press the microphone, say a short sentence, and your character says it in the video. It works in the theatre, in "I draw" and in the worlds. The voice is turned into words on your Mac: nothing is sent online and the recording is not kept.
