@@ -11,6 +11,20 @@ Instagram: [@ofekapp](https://www.instagram.com/ofekapp/) · Big brother for fil
 
 *Tes personnages prennent vie. Une application gratuite pour les enfants de 3 à 6 ans, sur les Mac Apple Silicon. Créée par Joseph, technicien en production cinématographique.*
 
+## New in 3.2.1 / Nouveautés 3.2.1
+
+🎉 **Happy New Year 2027!** A New Year message appears on the home page from January 1 to 7.
+
+🍼 **The magic baby bottle is easier to find** in the forest and in the attic: many more objects react when you touch them.
+
+🌱 **Your bean stays in its garden** after you give it a name: the old background no longer comes back.
+
+*🎉 **Bonne année 2027 !** Un message de bonne année s'affiche sur la page d'accueil, du 1er au 7 janvier.*
+
+*🍼 **Le biberon magique est plus facile à trouver** dans la forêt et dans le grenier : beaucoup plus d'objets réagissent quand on les touche.*
+
+*🌱 **Ton haricot reste dans son jardin** après son prénom : l'ancien décor ne revient plus.*
+
 ## New in 3.2.0 / Nouveautés 3.2.0
 
 ### 🟩 OFEKIDS 3.2.0 — a whole new OFEKIDS, for free
